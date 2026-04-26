@@ -1,0 +1,10 @@
+<div>
+  <h2>Ajouter un Contact</h2>
+  <input [(ngModel)]="nom" placeholder="Nom complet *">
+  <input [(ngModel)]="email" type="email" placeholder="Email *">
+  <input [(ngModel)]="telephone" placeholder="Téléphone">
+  <div *ngIf="nom">
+    <strong>Aperçu :</strong> {{ nom }} – {{ email }}
+  </div>
+  <button (click)="sauvegarder()">+ Ajouter le contact</button>
+</div>
